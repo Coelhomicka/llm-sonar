@@ -1,0 +1,7 @@
+{
+  "model_name": "template-baseline",
+  "model_version": "0.1.0",
+  "generator_type": "template_baseline",
+  "generated_code": "def add(a: int, b: int) -> int:\n    return a + b\n",
+  "metadata": {"source": "local_template"}
+}

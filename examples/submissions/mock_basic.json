@@ -1,0 +1,7 @@
+{
+  "model_name": "manual-basic",
+  "model_version": "manual",
+  "generator_type": "manual",
+  "generated_code": "def add(a, b):\n    return a + b\n",
+  "metadata": {}
+}
