@@ -1,0 +1,12 @@
+{
+  "title": "Add numbers",
+  "slug": "add-numbers",
+  "description": "Implement a function that returns the sum of two integers.",
+  "language": "python",
+  "difficulty": "easy",
+  "prompt": "Create a function add(a: int, b: int) -> int.",
+  "public_tests": "from solution import add\n\ndef test_add_positive_numbers():\n    assert add(1, 2) == 3\n",
+  "hidden_tests": "from solution import add\n\ndef test_add_negative_numbers():\n    assert add(-1, -2) == -3\n",
+  "timeout_seconds": 5,
+  "memory_limit_mb": 128
+}

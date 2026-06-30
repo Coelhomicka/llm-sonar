@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      LLM_SONAR_DATABASE_URL: sqlite:///./llm_sonar.db
+      LLM_SONAR_USE_DOCKER_SANDBOX: "false"
+      LLM_SONAR_DATASET_EXPORT_DIR: /app/exports
+    volumes:
+      - .:/app
